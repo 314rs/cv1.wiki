@@ -20,7 +20,7 @@ wahrscheinlich wird libusb benötigt. (nicht getestet)
 ## Flashen der CV1
 
 1. [Arduino IDE](https://www.arduino.cc/en/software) herunterladen.
-2. Als Board `Arudino Uno` auswählen. (`Tools` -> `Board` -> `Arduino Uno`
+2. Als Board `Arudino Uno` auswählen. (`Tools` -> `Board` -> `Arduino Uno`)
 3. `Tools` -> `Programmer` -> `AVRISP mkII`
 4. Programmer mit PC verbinden und CV1 mit Programmer verbinden
 4. CV1 mit passender Spannungsquelle verbinden.
