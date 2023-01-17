@@ -14,7 +14,7 @@ keine zusätzliche Treiberinstallation notwendig. (getestet mit BigSur, M1)
 
 
 ### Linux
-wahrscheinlich wird libusb benötigt.
+wahrscheinlich wird libusb benötigt. (nicht getestet)
 
 
 ## Flashen der CV1
