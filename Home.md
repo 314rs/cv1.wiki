@@ -26,4 +26,4 @@ wahrscheinlich wird libusb benötigt. (nicht getestet)
 4. CV1 mit passender Spannungsquelle verbinden.
 5. Hochladen mit `Sketch` -> `Upload Using Programmer`, __nicht__ über den Upload-Button.
 
-Dokumentation und Tutorials zur Nutung der Arduino IDE gibt's im Interne en masse.
+Dokumentation und Tutorials zur Nutung der Arduino IDE gibt's im Internet en masse.
