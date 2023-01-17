@@ -9,11 +9,11 @@
 6.  Rechts vom grünen Pfeil `libusb-win32 (v1.2.7.3)` mit den hoch/runter Pfeilen auswählen.
 7. `Install Driver`
 
-## MacOS
+### MacOS
 keine zusätzliche Treiberinstallation notwendig. (getestet mit BigSur, M1)
 
 
-## Linux
+### Linux
 wahrscheinlich wird libusb benötigt.
 
 
