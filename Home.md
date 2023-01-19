@@ -34,7 +34,7 @@ Die zwei XBee Module sind schon aufeinander programmiert. Das eigene Program kan
 
 1. Connection type: Serial
 2. Serial line korrekt einstellen (in der arduino IDE wird angezeigt, welche COM Ports verfügbar sind)
-3. Speed ensprechend der Zeile `Serial.begin(9600);` im Code
+3. Speed ensprechend der Zeile `Serial.begin(9600);` im Code einstellen
 
 Außerdem sind folgende Einstellungen zu empfehlen:
 1. Terminal -> Line dicipline options -> Local echo -> Force on
