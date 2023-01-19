@@ -28,3 +28,14 @@ wahrscheinlich wird libusb benötigt. (nicht getestet)
 5. Hochladen mit `Sketch` -> `Upload Using Programmer`, __nicht__ über den Upload-Button.
 
 Dokumentation und Tutorials zur Nutung der Arduino IDE gibt's im Internet en masse.
+
+## Serielle Kommunikation und XBee
+Die zwei XBee Module sind schon aufeinander programmiert. Das eigene Program kann so geschrieben werden, als wäre die serielle Schnittstelle wie bei einem original Arduino Board per USB mit dem PC verbunden. Falls der serielle Monitor der Arduino IDE nicht funktioniert, kann [PuTTY](https://www.putty.org/) benutzt werden. 
+
+1. Connection type: Serial
+2. Serial line korrekt einstellen (in der arduino IDE wird angezeigt, welche COM Ports verfügbar sind)
+3. Speed ensprechend der Zeile `Serial.begin(9600);` im Code
+
+Außerdem sind folgende Einstellungen zu empfehlen:
+1. Terminal -> Line dicipline options -> Local echo -> Force on
+
